@@ -6,6 +6,11 @@
   "scripts": {
     "start": "node server.js"
   },
-  "keywords": ["chess", "ajedrez", "game"],
-  "license": "MIT"
+  "keywords": [
+    "chess",
+    "ajedrez",
+    "game"
+  ],
+  "license": "MIT",
+  "author": "Fundación Instituto Tecnológico del Atlántico"
 }
